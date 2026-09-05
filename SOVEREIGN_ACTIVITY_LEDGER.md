@@ -1,1 +1,1 @@
-Sovereign Seal #16: sha256:2cb852f7f361799404dd7c5c
+Sovereign Seal #17: sha256:3a2556f49ea90887e9676714

@@ -1,1 +1,1 @@
-Sovereign Seal #26: sha256:1331ac43f29b3379ca76c188
+Sovereign Seal #27: sha256:15c03516e7da698d483dc6ce

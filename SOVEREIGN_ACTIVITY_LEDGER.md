@@ -1,1 +1,1 @@
-Sovereign Seal #69: sha256:e6d8436ca261fb64368a6071
+Sovereign Seal #70: sha256:8d012b5b83b0d06d53efd736

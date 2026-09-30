@@ -1,1 +1,1 @@
-Sovereign Seal #222: sha256:6aff54ba53677b8114d72645
+Sovereign Seal #223: sha256:671aaa95ff6b5a43614b72c1

@@ -1,1 +1,1 @@
-Sovereign Seal #406: sha256:8a9c278407485f1706d04de5
+Sovereign Seal #407: sha256:8ddfc2c77d4da7ad41a00b7c

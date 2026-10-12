@@ -1,1 +1,1 @@
-Sovereign Seal #403: sha256:777b72b46682336755dece49
+Sovereign Seal #404: sha256:400e43f4b044f99ab7eccc0c

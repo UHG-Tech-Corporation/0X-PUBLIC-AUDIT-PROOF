@@ -1,1 +1,1 @@
-Sovereign Seal #472: sha256:7e54cf4305878b2571a1c04e
+Sovereign Seal #473: sha256:fbad86baae43099756b91487

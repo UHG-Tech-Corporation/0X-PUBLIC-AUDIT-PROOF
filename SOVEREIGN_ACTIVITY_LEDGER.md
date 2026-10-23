@@ -1,1 +1,1 @@
-Sovereign Seal #621: sha256:924407fb376f703cd5242de1
+Sovereign Seal #622: sha256:a0d0ddcfa94e309992aea81d

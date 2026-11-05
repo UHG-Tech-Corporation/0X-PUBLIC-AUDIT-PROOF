@@ -1,1 +1,1 @@
-Sovereign Seal #875: sha256:64a6d2a74604014ac4775a5f
+Sovereign Seal #876: sha256:21f6f42e6e6b16e03a072aef

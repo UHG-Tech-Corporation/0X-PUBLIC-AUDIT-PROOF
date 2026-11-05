@@ -1,1 +1,1 @@
-Sovereign Seal #802: sha256:88f510e37f0985c488d9ab81
+Sovereign Seal #803: sha256:6e3dca4eba55083bd4c8da01

@@ -1,1 +1,1 @@
-Sovereign Seal #918: sha256:d4af512b97f2fff62d1dc8b2
+Sovereign Seal #919: sha256:614969b07a6980efb6653109

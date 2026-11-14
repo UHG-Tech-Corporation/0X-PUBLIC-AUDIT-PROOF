@@ -1,1 +1,1 @@
-Sovereign Seal #970: sha256:86a6415b29e29d98ff77becf
+Sovereign Seal #971: sha256:fbfcad530905f63be62007da

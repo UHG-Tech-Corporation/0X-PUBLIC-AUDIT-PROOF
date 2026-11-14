@@ -1,1 +1,1 @@
-Sovereign Seal #993: sha256:955952d57874e7289fd7d12d
+Sovereign Seal #994: sha256:6f07618b25afa6daaef4f3dc

@@ -1,1 +1,1 @@
-Sovereign Seal #1227: sha256:c39377bc90e387823ac98929
+Sovereign Seal #1228: sha256:e8553081cbf36f180af765c2

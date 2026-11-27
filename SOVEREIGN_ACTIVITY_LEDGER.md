@@ -1,1 +1,1 @@
-Sovereign Seal #1382: sha256:0cd4c67fb7d549b8a8b1e717
+Sovereign Seal #1383: sha256:27c7fcdec7cddad0fef5189f
